@@ -12,7 +12,7 @@ For now, if you are experimented enough you can try to pull this repository and 
 
 ## Licence
 > WeirdAddition (Minecraft mod)
-> Copyright (C) 2019 Team Dreeks (Nathan <Oxodao> JANCZEWSKI, Guillaume <Cylgom>)
+> Copyright (C) 2019 Team Dreeks (Nathan \<Oxodao\> JANCZEWSKI, Guillaume \<Cylgom\>)
 
 > This program is free software: you can redistribute it and/or modify
 > it under the terms of the GNU General Public License as published by
