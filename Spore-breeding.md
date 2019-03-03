@@ -1,9 +1,9 @@
 ## Spore breeding
 You can get two type of spore: the cow spore and the fish spore.
 
-This item, the _spore extractor_ can be used by right clicking a cow or crafting it with a fish (This will be changed in the aquatic update since there will be real fishes) to get some spore of the kind you need.
+The _spore extractor_ can be used by right clicking a cow or crafting it with a fish (This will be changed in the aquatic update since there will be real fishes) to get some spore of the kind you need.
 
-The _spore extractor_ lasts for 30 usages and have a 1/3 rate of success.
+This tool lasts for 30 usages and have a 1/3 rate of success.
 
 ![Craft Spore extractor](https://dreeks.xyz/weirdadditions/craft_spore_extractor.png)
 
