@@ -23,12 +23,12 @@ The mixed juice is an interesting item. Even though it costs a lot of item to cr
 
 In order to craft it, you will need to have some _Sweet food mixture_. The recipe is shapeless so you can put the ingredient in any order.
 
-PHOTO DU CRAFT DU FOOD_MIXTURE
+![Sweet food mixture](https://dreeks.xyz/weirdadditions/craft_food_mixture.png)
 
 Then you simply put three of them over a glass bottle to get one filled nursing bottle of _Mixed juice_
 
-PHOTO DU CRAFT DU MIXED_JUICE
+![Mixed juice](https://dreeks.xyz/weirdadditions/craft_mixed_juice.png)
 
 This one will last for 20 usage, and each of them will fill two point of your hunger bar. It won't break as it is refillable by adding three mixed juice to it
 
-PHOTO DU REFILL DU MIXED_JUICE
+![Overcooked rotten flesh](https://dreeks.xyz/weirdadditions/craft_refill_mixed_juice.png)
