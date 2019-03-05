@@ -12,5 +12,5 @@ The _spore_ can then be planted on a farmland just like any seed. Once grown, a 
 ![Usage spore extractor cow](https://dreeks.xyz/weirdadditions/usage_spore_extractor.png)
 USAGE SPORE EXTRACTOR FISH
 
-GROWN COW SPORE
-GROWN FISH SPORE
+![Grown spores](https://dreeks.xyz/weirdadditions/grown_spores.png)
+At this point, your spore are grown, wait a bit more and they'll spawn in the world.
