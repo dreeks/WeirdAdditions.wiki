@@ -12,7 +12,7 @@ The _spore_ can then be planted on a farmland just like any seed. Once grown, a 
 ![Usage spore extractor cow](https://dreeks.xyz/weirdadditions/usage_spore_extractor.png)
 
 To get a _fish spore_ just craft a standard fish alongside the spore extractor.
-![Craft fish spore]()
+![Craft fish spore](https://dreeks.xyz/weirdadditions/craft_spore_fish.png)
 
 ![Grown spores](https://dreeks.xyz/weirdadditions/grown_spores.png)
 At this point, your spore are grown, wait a bit more and they'll spawn in the world.
